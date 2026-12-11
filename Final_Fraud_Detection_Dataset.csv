@@ -1,0 +1,1001 @@
+Transaction_ID,Amount,Transaction_Hour,Location,Transactions_Last_Hour,Account_Age_Days,Fraud_Status,Risk_Score,Risk_Level,Risk_Factors
+1,15895,1,Canada,11,1220,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+2,960,23,USA,8,421,Genuine,0,Low Risk,No Risk Factors
+3,76920,12,USA,2,1592,Genuine,0,Low Risk,No Risk Factors
+4,54986,5,USA,6,833,Genuine,0,Low Risk,No Risk Factors
+5,6365,4,UK,13,1217,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+6,82486,0,USA,5,559,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+7,37294,20,India,12,1172,Genuine,25,Low Risk,Frequent Transactions
+8,87598,21,Canada,2,1811,Genuine,25,Low Risk,High Amount
+9,44231,20,Canada,11,1693,Genuine,25,Low Risk,Frequent Transactions
+10,60363,5,India,10,1226,Genuine,0,Low Risk,No Risk Factors
+11,16123,5,UK,1,1468,Genuine,0,Low Risk,No Risk Factors
+12,41190,22,UK,8,914,Genuine,0,Low Risk,No Risk Factors
+13,67321,15,Canada,2,1443,Genuine,0,Low Risk,No Risk Factors
+14,64920,3,USA,7,1451,Genuine,25,Low Risk,Unusual Time
+15,869,10,UK,9,1007,Genuine,0,Low Risk,No Risk Factors
+16,59835,23,UK,9,1503,Genuine,0,Low Risk,No Risk Factors
+17,63055,22,India,8,1499,Genuine,0,Low Risk,No Risk Factors
+18,65025,8,India,11,126,Genuine,25,Low Risk,Frequent Transactions
+19,68069,22,USA,14,395,Genuine,25,Low Risk,Frequent Transactions
+20,5411,2,UK,12,817,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+21,83204,18,UK,10,881,Genuine,25,Low Risk,High Amount
+22,53807,7,India,9,1830,Genuine,0,Low Risk,No Risk Factors
+23,85405,4,UK,2,576,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+24,28793,3,Canada,6,325,Genuine,25,Low Risk,Unusual Time
+25,72032,23,India,4,1416,Genuine,0,Low Risk,No Risk Factors
+26,93116,5,USA,14,930,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+27,25758,1,India,4,1712,Genuine,25,Low Risk,Unusual Time
+28,84578,19,UK,5,1652,Genuine,25,Low Risk,High Amount
+29,18531,10,USA,12,1464,Genuine,25,Low Risk,Frequent Transactions
+30,2847,3,India,3,1228,Genuine,25,Low Risk,Unusual Time
+31,59250,14,Canada,14,1510,Genuine,25,Low Risk,Frequent Transactions
+32,65825,5,Canada,1,833,Genuine,0,Low Risk,No Risk Factors
+33,84754,21,India,8,1055,Genuine,25,Low Risk,High Amount
+34,35873,16,Canada,5,1412,Genuine,0,Low Risk,No Risk Factors
+35,67535,23,Canada,3,1649,Genuine,0,Low Risk,No Risk Factors
+36,56986,5,Canada,10,1901,Genuine,0,Low Risk,No Risk Factors
+37,66903,18,USA,14,1458,Genuine,25,Low Risk,Frequent Transactions
+38,31651,1,Canada,7,837,Genuine,25,Low Risk,Unusual Time
+39,11494,14,Canada,7,926,Genuine,0,Low Risk,No Risk Factors
+40,69192,10,Canada,1,1400,Genuine,0,Low Risk,No Risk Factors
+41,3990,7,USA,12,1368,Genuine,25,Low Risk,Frequent Transactions
+42,41706,18,India,9,443,Genuine,0,Low Risk,No Risk Factors
+43,96376,12,UK,2,1603,Genuine,25,Low Risk,High Amount
+44,80138,11,Canada,5,75,Genuine,25,Low Risk,High Amount
+45,87413,4,India,13,557,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+46,10727,5,Canada,14,1796,Genuine,25,Low Risk,Frequent Transactions
+47,8892,21,USA,5,1690,Genuine,0,Low Risk,No Risk Factors
+48,74069,3,India,14,1179,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+49,43101,18,USA,8,1454,Genuine,0,Low Risk,No Risk Factors
+50,76652,19,Canada,14,363,Genuine,25,Low Risk,Frequent Transactions
+51,23997,0,Canada,8,448,Genuine,25,Low Risk,Unusual Time
+52,68248,19,USA,14,1258,Genuine,25,Low Risk,Frequent Transactions
+53,23583,16,UK,7,1587,Genuine,0,Low Risk,No Risk Factors
+54,48655,11,USA,7,1842,Genuine,0,Low Risk,No Risk Factors
+55,17259,14,Canada,12,262,Genuine,25,Low Risk,Frequent Transactions
+56,80177,0,USA,11,1851,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+57,36020,13,UK,6,125,Genuine,0,Low Risk,No Risk Factors
+58,92167,5,USA,6,911,Genuine,25,Low Risk,High Amount
+59,67221,4,UK,11,245,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+60,69579,10,UK,9,542,Genuine,0,Low Risk,No Risk Factors
+61,89575,3,USA,6,1962,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+62,19557,12,USA,12,485,Genuine,25,Low Risk,Frequent Transactions
+63,66657,10,India,13,122,Genuine,25,Low Risk,Frequent Transactions
+64,77289,2,Canada,13,125,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+65,79053,0,UK,2,1573,Genuine,25,Low Risk,Unusual Time
+66,53095,5,India,2,170,Genuine,0,Low Risk,No Risk Factors
+67,40857,17,USA,13,124,Genuine,25,Low Risk,Frequent Transactions
+68,9792,23,Canada,5,1893,Genuine,0,Low Risk,No Risk Factors
+69,45858,9,India,4,1059,Genuine,0,Low Risk,No Risk Factors
+70,72509,4,UK,11,1111,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+71,71311,22,India,2,646,Genuine,0,Low Risk,No Risk Factors
+72,65797,9,UK,3,1732,Genuine,0,Low Risk,No Risk Factors
+73,37165,11,USA,7,786,Genuine,0,Low Risk,No Risk Factors
+74,92193,1,Canada,8,201,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+75,99399,12,Canada,12,369,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+76,32706,7,Canada,13,797,Genuine,25,Low Risk,Frequent Transactions
+77,11634,1,USA,6,77,Genuine,25,Low Risk,Unusual Time
+78,94763,19,UK,11,59,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+79,40497,0,USA,5,431,Genuine,25,Low Risk,Unusual Time
+80,91487,4,Canada,13,638,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+81,1116,8,USA,1,1524,Genuine,0,Low Risk,No Risk Factors
+82,89889,16,USA,8,1937,Genuine,25,Low Risk,High Amount
+83,55691,8,USA,3,109,Genuine,0,Low Risk,No Risk Factors
+84,89912,10,UK,6,1760,Genuine,25,Low Risk,High Amount
+85,23347,14,India,3,1008,Genuine,0,Low Risk,No Risk Factors
+86,24400,23,India,7,1302,Genuine,0,Low Risk,No Risk Factors
+87,74165,5,USA,13,68,Genuine,25,Low Risk,Frequent Transactions
+88,82898,22,India,14,1093,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+89,9368,2,India,7,1189,Genuine,25,Low Risk,Unusual Time
+90,86907,16,USA,12,1513,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+91,12285,4,USA,9,305,Genuine,25,Low Risk,Unusual Time
+92,63804,11,Canada,5,1933,Genuine,0,Low Risk,No Risk Factors
+93,86879,17,India,8,674,Genuine,25,Low Risk,High Amount
+94,39199,13,UK,10,365,Genuine,0,Low Risk,No Risk Factors
+95,8671,20,USA,10,1878,Genuine,0,Low Risk,No Risk Factors
+96,38144,23,Canada,8,821,Genuine,0,Low Risk,No Risk Factors
+97,51314,10,UK,1,1403,Genuine,0,Low Risk,No Risk Factors
+98,61328,8,India,12,343,Genuine,25,Low Risk,Frequent Transactions
+99,49084,1,Canada,5,947,Genuine,25,Low Risk,Unusual Time
+100,40874,11,USA,3,899,Genuine,0,Low Risk,No Risk Factors
+101,2668,2,UK,1,1578,Genuine,25,Low Risk,Unusual Time
+102,62692,2,USA,4,1378,Genuine,25,Low Risk,Unusual Time
+103,67663,0,India,8,1440,Genuine,25,Low Risk,Unusual Time
+104,2795,7,UK,3,1133,Genuine,0,Low Risk,No Risk Factors
+105,48290,21,India,10,1587,Genuine,0,Low Risk,No Risk Factors
+106,5358,7,India,2,762,Genuine,0,Low Risk,No Risk Factors
+107,87638,10,Canada,11,1521,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+108,39604,8,USA,9,341,Genuine,0,Low Risk,No Risk Factors
+109,33259,4,UK,10,942,Genuine,25,Low Risk,Unusual Time
+110,14086,13,India,5,383,Genuine,0,Low Risk,No Risk Factors
+111,61958,2,India,14,1004,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+112,12766,20,UK,7,1557,Genuine,0,Low Risk,No Risk Factors
+113,38760,4,India,11,300,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+114,3661,4,Canada,11,139,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+115,26954,18,Canada,2,359,Genuine,0,Low Risk,No Risk Factors
+116,64605,13,Canada,9,836,Genuine,0,Low Risk,No Risk Factors
+117,52351,3,Canada,13,1523,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+118,22762,12,India,9,1409,Genuine,0,Low Risk,No Risk Factors
+119,8492,9,UK,4,1628,Genuine,0,Low Risk,No Risk Factors
+120,30635,17,UK,4,1983,Genuine,0,Low Risk,No Risk Factors
+121,78703,7,UK,6,1304,Genuine,0,Low Risk,No Risk Factors
+122,52356,7,UK,10,1661,Genuine,0,Low Risk,No Risk Factors
+123,89235,6,USA,10,483,Genuine,25,Low Risk,High Amount
+124,35322,7,UK,10,909,Genuine,0,Low Risk,No Risk Factors
+125,77473,13,USA,6,1135,Genuine,0,Low Risk,No Risk Factors
+126,79675,18,USA,12,866,Genuine,25,Low Risk,Frequent Transactions
+127,96454,5,Canada,1,139,Genuine,25,Low Risk,High Amount
+128,84751,0,USA,14,996,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+129,63435,22,India,14,435,Genuine,25,Low Risk,Frequent Transactions
+130,11065,14,USA,9,509,Genuine,0,Low Risk,No Risk Factors
+131,24638,0,Canada,2,273,Genuine,25,Low Risk,Unusual Time
+132,70692,16,USA,5,1123,Genuine,0,Low Risk,No Risk Factors
+133,98118,0,India,9,1788,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+134,8210,14,India,4,1874,Genuine,0,Low Risk,No Risk Factors
+135,79409,22,India,11,104,Genuine,25,Low Risk,Frequent Transactions
+136,27366,1,Canada,3,1238,Genuine,25,Low Risk,Unusual Time
+137,53092,13,Canada,7,1785,Genuine,0,Low Risk,No Risk Factors
+138,83048,20,UK,6,1688,Genuine,25,Low Risk,High Amount
+139,98906,7,Canada,8,762,Genuine,25,Low Risk,High Amount
+140,7010,7,India,3,787,Genuine,0,Low Risk,No Risk Factors
+141,91082,18,India,5,165,Genuine,25,Low Risk,High Amount
+142,306,6,Canada,10,999,Genuine,0,Low Risk,No Risk Factors
+143,87154,18,USA,4,1877,Genuine,25,Low Risk,High Amount
+144,87997,5,Canada,13,520,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+145,23519,5,Canada,4,1308,Genuine,0,Low Risk,No Risk Factors
+146,50736,2,India,4,517,Genuine,25,Low Risk,Unusual Time
+147,50115,6,UK,10,657,Genuine,0,Low Risk,No Risk Factors
+148,54368,18,India,8,613,Genuine,0,Low Risk,No Risk Factors
+149,88039,7,UK,6,164,Genuine,25,Low Risk,High Amount
+150,18241,9,India,3,1910,Genuine,0,Low Risk,No Risk Factors
+151,80456,19,Canada,10,1683,Genuine,25,Low Risk,High Amount
+152,72010,14,India,5,64,Genuine,0,Low Risk,No Risk Factors
+153,56144,14,India,6,1115,Genuine,0,Low Risk,No Risk Factors
+154,67314,0,India,5,1141,Genuine,25,Low Risk,Unusual Time
+155,33927,19,Canada,6,1890,Genuine,0,Low Risk,No Risk Factors
+156,55920,6,Canada,8,267,Genuine,0,Low Risk,No Risk Factors
+157,62723,3,Canada,7,1846,Genuine,25,Low Risk,Unusual Time
+158,81834,5,Canada,5,1709,Genuine,25,Low Risk,High Amount
+159,75550,0,UK,10,1583,Genuine,25,Low Risk,Unusual Time
+160,93526,4,UK,6,1164,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+161,22399,22,USA,14,246,Genuine,25,Low Risk,Frequent Transactions
+162,43685,0,Canada,4,1685,Genuine,25,Low Risk,Unusual Time
+163,64144,3,UK,12,1782,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+164,42657,21,India,9,395,Genuine,0,Low Risk,No Risk Factors
+165,49180,1,Canada,13,1511,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+166,2793,9,USA,4,476,Genuine,0,Low Risk,No Risk Factors
+167,95103,4,USA,1,1541,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+168,95359,9,USA,7,977,Genuine,25,Low Risk,High Amount
+169,69263,0,India,7,1208,Genuine,25,Low Risk,Unusual Time
+170,26039,21,UK,4,1044,Genuine,0,Low Risk,No Risk Factors
+171,49025,5,India,13,1961,Genuine,25,Low Risk,Frequent Transactions
+172,43041,12,Canada,14,558,Genuine,25,Low Risk,Frequent Transactions
+173,21934,14,USA,3,1018,Genuine,0,Low Risk,No Risk Factors
+174,18147,3,India,8,1548,Genuine,25,Low Risk,Unusual Time
+175,26205,12,India,5,1606,Genuine,0,Low Risk,No Risk Factors
+176,75866,23,UK,10,1553,Genuine,0,Low Risk,No Risk Factors
+177,15807,19,UK,7,883,Genuine,0,Low Risk,No Risk Factors
+178,22076,23,USA,4,147,Genuine,0,Low Risk,No Risk Factors
+179,44362,14,India,4,666,Genuine,0,Low Risk,No Risk Factors
+180,23876,7,India,8,1328,Genuine,0,Low Risk,No Risk Factors
+181,30180,4,UK,14,620,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+182,66942,14,India,8,1772,Genuine,0,Low Risk,No Risk Factors
+183,61473,3,India,2,820,Genuine,25,Low Risk,Unusual Time
+184,6876,11,India,14,864,Genuine,25,Low Risk,Frequent Transactions
+185,92887,12,UK,2,582,Genuine,25,Low Risk,High Amount
+186,55116,1,USA,3,1023,Genuine,25,Low Risk,Unusual Time
+187,9574,18,Canada,12,695,Genuine,25,Low Risk,Frequent Transactions
+188,58153,18,USA,12,1786,Genuine,25,Low Risk,Frequent Transactions
+189,22059,3,Canada,3,1252,Genuine,25,Low Risk,Unusual Time
+190,5630,3,India,1,1126,Genuine,25,Low Risk,Unusual Time
+191,94956,10,USA,14,1611,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+192,3848,4,Canada,3,1441,Genuine,25,Low Risk,Unusual Time
+193,97604,19,UK,6,1982,Genuine,25,Low Risk,High Amount
+194,98198,10,UK,8,1240,Genuine,25,Low Risk,High Amount
+195,13645,9,USA,13,407,Genuine,25,Low Risk,Frequent Transactions
+196,66299,7,USA,12,399,Genuine,25,Low Risk,Frequent Transactions
+197,34866,5,India,14,1947,Genuine,25,Low Risk,Frequent Transactions
+198,73630,5,USA,10,715,Genuine,0,Low Risk,No Risk Factors
+199,93657,7,India,6,704,Genuine,25,Low Risk,High Amount
+200,61187,22,India,5,761,Genuine,0,Low Risk,No Risk Factors
+201,95939,14,UK,4,499,Genuine,25,Low Risk,High Amount
+202,68940,13,UK,3,1778,Genuine,0,Low Risk,No Risk Factors
+203,54484,10,Canada,13,1489,Genuine,25,Low Risk,Frequent Transactions
+204,51105,11,UK,4,1715,Genuine,0,Low Risk,No Risk Factors
+205,46676,12,UK,14,1973,Genuine,25,Low Risk,Frequent Transactions
+206,39453,7,USA,7,974,Genuine,0,Low Risk,No Risk Factors
+207,62103,17,UK,1,1755,Genuine,0,Low Risk,No Risk Factors
+208,83311,0,Canada,7,82,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+209,52833,14,USA,1,604,Genuine,0,Low Risk,No Risk Factors
+210,65418,7,Canada,2,1971,Genuine,0,Low Risk,No Risk Factors
+211,89574,10,UK,4,1711,Genuine,25,Low Risk,High Amount
+212,23764,11,Canada,1,1775,Genuine,0,Low Risk,No Risk Factors
+213,67272,11,USA,11,772,Genuine,25,Low Risk,Frequent Transactions
+214,85716,3,India,12,903,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+215,93364,15,Canada,11,365,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+216,26836,3,Canada,11,163,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+217,94309,4,USA,9,1072,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+218,954,23,USA,12,511,Genuine,25,Low Risk,Frequent Transactions
+219,90184,4,Canada,6,1353,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+220,38723,7,UK,13,1864,Genuine,25,Low Risk,Frequent Transactions
+221,7492,9,Canada,1,116,Genuine,0,Low Risk,No Risk Factors
+222,55780,16,USA,1,941,Genuine,0,Low Risk,No Risk Factors
+223,46817,8,India,6,1873,Genuine,0,Low Risk,No Risk Factors
+224,87192,21,India,4,337,Genuine,25,Low Risk,High Amount
+225,50959,18,UK,4,881,Genuine,0,Low Risk,No Risk Factors
+226,26409,13,Canada,11,737,Genuine,25,Low Risk,Frequent Transactions
+227,87555,7,India,6,1888,Genuine,25,Low Risk,High Amount
+228,63834,8,Canada,14,840,Genuine,25,Low Risk,Frequent Transactions
+229,70567,21,USA,12,147,Genuine,25,Low Risk,Frequent Transactions
+230,52762,10,India,11,1599,Genuine,25,Low Risk,Frequent Transactions
+231,98606,22,UK,7,1830,Genuine,25,Low Risk,High Amount
+232,12788,0,USA,9,1347,Genuine,25,Low Risk,Unusual Time
+233,25442,13,UK,10,443,Genuine,0,Low Risk,No Risk Factors
+234,37257,4,USA,5,837,Genuine,25,Low Risk,Unusual Time
+235,67963,20,India,9,1037,Genuine,0,Low Risk,No Risk Factors
+236,52183,13,UK,4,943,Genuine,0,Low Risk,No Risk Factors
+237,65833,3,UK,13,1518,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+238,89145,21,USA,10,1725,Genuine,25,Low Risk,High Amount
+239,34798,22,UK,2,287,Genuine,0,Low Risk,No Risk Factors
+240,80723,0,USA,3,720,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+241,22771,21,USA,13,1138,Genuine,25,Low Risk,Frequent Transactions
+242,25284,22,USA,11,480,Genuine,25,Low Risk,Frequent Transactions
+243,93484,18,USA,1,22,Genuine,25,Low Risk,High Amount
+244,42207,7,India,14,1373,Genuine,25,Low Risk,Frequent Transactions
+245,86302,14,USA,14,1750,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+246,51763,20,Canada,6,683,Genuine,0,Low Risk,No Risk Factors
+247,15808,14,UK,13,1859,Genuine,25,Low Risk,Frequent Transactions
+248,92006,8,Canada,6,1590,Genuine,25,Low Risk,High Amount
+249,49911,20,India,1,906,Genuine,0,Low Risk,No Risk Factors
+250,2911,8,Canada,11,1834,Genuine,25,Low Risk,Frequent Transactions
+251,56350,9,UK,13,320,Genuine,25,Low Risk,Frequent Transactions
+252,72182,19,Canada,3,126,Genuine,0,Low Risk,No Risk Factors
+253,34854,20,India,5,277,Genuine,0,Low Risk,No Risk Factors
+254,95842,8,USA,3,1228,Genuine,25,Low Risk,High Amount
+255,11511,2,Canada,10,194,Genuine,25,Low Risk,Unusual Time
+256,3011,19,India,3,1705,Genuine,0,Low Risk,No Risk Factors
+257,67370,10,India,14,1688,Genuine,25,Low Risk,Frequent Transactions
+258,83863,5,UK,10,1571,Genuine,25,Low Risk,High Amount
+259,8780,1,UK,3,696,Genuine,25,Low Risk,Unusual Time
+260,84996,6,Canada,5,1310,Genuine,25,Low Risk,High Amount
+261,83979,17,USA,13,57,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+262,71395,1,India,5,1758,Genuine,25,Low Risk,Unusual Time
+263,88714,16,Canada,4,1327,Genuine,25,Low Risk,High Amount
+264,11211,10,India,1,1187,Genuine,0,Low Risk,No Risk Factors
+265,37604,11,India,5,19,Genuine,0,Low Risk,No Risk Factors
+266,1902,18,USA,10,1394,Genuine,0,Low Risk,No Risk Factors
+267,8255,21,USA,5,264,Genuine,0,Low Risk,No Risk Factors
+268,73756,23,Canada,4,794,Genuine,0,Low Risk,No Risk Factors
+269,39484,6,USA,6,113,Genuine,0,Low Risk,No Risk Factors
+270,47354,19,USA,10,1512,Genuine,0,Low Risk,No Risk Factors
+271,22018,5,Canada,4,1351,Genuine,0,Low Risk,No Risk Factors
+272,86081,20,USA,14,542,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+273,60813,23,UK,7,647,Genuine,0,Low Risk,No Risk Factors
+274,30406,0,India,7,579,Genuine,25,Low Risk,Unusual Time
+275,16746,16,India,2,1089,Genuine,0,Low Risk,No Risk Factors
+276,46943,10,India,3,1316,Genuine,0,Low Risk,No Risk Factors
+277,96701,21,India,1,25,Genuine,25,Low Risk,High Amount
+278,90835,17,Canada,8,1573,Genuine,25,Low Risk,High Amount
+279,16471,20,India,9,1,Genuine,25,Low Risk,New Account
+280,77471,16,India,4,911,Genuine,0,Low Risk,No Risk Factors
+281,2149,6,India,6,1573,Genuine,0,Low Risk,No Risk Factors
+282,31716,16,India,9,141,Genuine,0,Low Risk,No Risk Factors
+283,21032,19,UK,6,1768,Genuine,0,Low Risk,No Risk Factors
+284,29955,8,India,14,648,Genuine,25,Low Risk,Frequent Transactions
+285,61534,16,UK,12,1925,Genuine,25,Low Risk,Frequent Transactions
+286,72794,19,Canada,12,188,Genuine,25,Low Risk,Frequent Transactions
+287,43116,21,USA,12,1152,Genuine,25,Low Risk,Frequent Transactions
+288,7500,21,India,9,201,Genuine,0,Low Risk,No Risk Factors
+289,42742,7,USA,4,1151,Genuine,0,Low Risk,No Risk Factors
+290,15251,16,USA,8,257,Genuine,0,Low Risk,No Risk Factors
+291,51507,6,Canada,9,1700,Genuine,0,Low Risk,No Risk Factors
+292,66790,0,USA,4,547,Genuine,25,Low Risk,Unusual Time
+293,4599,12,UK,5,194,Genuine,0,Low Risk,No Risk Factors
+294,6395,22,USA,14,703,Genuine,25,Low Risk,Frequent Transactions
+295,59140,18,USA,8,1128,Genuine,0,Low Risk,No Risk Factors
+296,12283,23,USA,12,1559,Genuine,25,Low Risk,Frequent Transactions
+297,29399,18,India,10,1289,Genuine,0,Low Risk,No Risk Factors
+298,12974,16,India,14,802,Genuine,25,Low Risk,Frequent Transactions
+299,32811,12,UK,6,942,Genuine,0,Low Risk,No Risk Factors
+300,5639,15,UK,12,1998,Genuine,25,Low Risk,Frequent Transactions
+301,53451,7,India,7,1408,Genuine,0,Low Risk,No Risk Factors
+302,61367,18,UK,3,1284,Genuine,0,Low Risk,No Risk Factors
+303,48454,17,India,7,414,Genuine,0,Low Risk,No Risk Factors
+304,2657,0,Canada,12,1382,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+305,38460,13,USA,14,1099,Genuine,25,Low Risk,Frequent Transactions
+306,82118,18,USA,8,1379,Genuine,25,Low Risk,High Amount
+307,2300,14,UK,10,1608,Genuine,0,Low Risk,No Risk Factors
+308,68597,17,India,6,1795,Genuine,0,Low Risk,No Risk Factors
+309,47075,1,India,10,910,Genuine,25,Low Risk,Unusual Time
+310,21457,21,UK,9,188,Genuine,0,Low Risk,No Risk Factors
+311,77605,16,India,13,1997,Genuine,25,Low Risk,Frequent Transactions
+312,2969,17,Canada,6,1709,Genuine,0,Low Risk,No Risk Factors
+313,61235,5,USA,12,1314,Genuine,25,Low Risk,Frequent Transactions
+314,50208,18,UK,9,45,Genuine,0,Low Risk,No Risk Factors
+315,94279,3,UK,13,1597,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+316,90372,0,India,4,83,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+317,38567,7,UK,8,1147,Genuine,0,Low Risk,No Risk Factors
+318,23428,22,Canada,11,358,Genuine,25,Low Risk,Frequent Transactions
+319,91512,6,India,4,1552,Genuine,25,Low Risk,High Amount
+320,86931,2,India,2,1090,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+321,4087,9,India,10,936,Genuine,0,Low Risk,No Risk Factors
+322,58971,9,India,11,1681,Genuine,25,Low Risk,Frequent Transactions
+323,22499,18,Canada,9,375,Genuine,0,Low Risk,No Risk Factors
+324,46314,13,India,5,162,Genuine,0,Low Risk,No Risk Factors
+325,99622,1,UK,4,1770,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+326,86516,0,Canada,2,1404,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+327,70371,22,USA,1,1680,Genuine,0,Low Risk,No Risk Factors
+328,44164,22,USA,11,1382,Genuine,25,Low Risk,Frequent Transactions
+329,70191,17,UK,7,1212,Genuine,0,Low Risk,No Risk Factors
+330,40918,6,UK,6,322,Genuine,0,Low Risk,No Risk Factors
+331,45625,7,Canada,2,450,Genuine,0,Low Risk,No Risk Factors
+332,19930,0,USA,8,1498,Genuine,25,Low Risk,Unusual Time
+333,17529,22,USA,11,1037,Genuine,25,Low Risk,Frequent Transactions
+334,6993,2,USA,4,184,Genuine,25,Low Risk,Unusual Time
+335,80009,23,USA,8,111,Genuine,25,Low Risk,High Amount
+336,47433,22,USA,7,1951,Genuine,0,Low Risk,No Risk Factors
+337,3536,7,India,5,508,Genuine,0,Low Risk,No Risk Factors
+338,74390,21,UK,10,1314,Genuine,0,Low Risk,No Risk Factors
+339,76313,14,India,10,295,Genuine,0,Low Risk,No Risk Factors
+340,5995,4,USA,12,1475,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+341,19838,2,Canada,8,904,Genuine,25,Low Risk,Unusual Time
+342,30846,18,Canada,14,1239,Genuine,25,Low Risk,Frequent Transactions
+343,49477,0,USA,9,974,Genuine,25,Low Risk,Unusual Time
+344,48504,14,USA,5,632,Genuine,0,Low Risk,No Risk Factors
+345,54145,7,Canada,10,1918,Genuine,0,Low Risk,No Risk Factors
+346,97988,1,India,5,1591,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+347,39890,2,India,2,1051,Genuine,25,Low Risk,Unusual Time
+348,5700,23,USA,5,1654,Genuine,0,Low Risk,No Risk Factors
+349,94760,13,India,3,733,Genuine,25,Low Risk,High Amount
+350,93279,23,Canada,7,1255,Genuine,25,Low Risk,High Amount
+351,40864,13,India,10,1589,Genuine,0,Low Risk,No Risk Factors
+352,74643,10,USA,5,1831,Genuine,0,Low Risk,No Risk Factors
+353,45814,15,Canada,8,321,Genuine,0,Low Risk,No Risk Factors
+354,56935,3,India,1,913,Genuine,25,Low Risk,Unusual Time
+355,73844,19,UK,3,1257,Genuine,0,Low Risk,No Risk Factors
+356,56591,4,Canada,3,1694,Genuine,25,Low Risk,Unusual Time
+357,18689,21,Canada,9,437,Genuine,0,Low Risk,No Risk Factors
+358,43584,20,UK,5,781,Genuine,0,Low Risk,No Risk Factors
+359,83089,13,UK,12,1557,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+360,36312,22,Canada,9,1427,Genuine,0,Low Risk,No Risk Factors
+361,43625,15,UK,13,1077,Genuine,25,Low Risk,Frequent Transactions
+362,47302,17,USA,9,1811,Genuine,0,Low Risk,No Risk Factors
+363,32735,6,USA,1,1337,Genuine,0,Low Risk,No Risk Factors
+364,63308,9,USA,2,1305,Genuine,0,Low Risk,No Risk Factors
+365,33928,6,Canada,5,726,Genuine,0,Low Risk,No Risk Factors
+366,18811,0,UK,4,31,Genuine,25,Low Risk,Unusual Time
+367,3520,22,UK,10,337,Genuine,0,Low Risk,No Risk Factors
+368,96852,20,India,9,183,Genuine,25,Low Risk,High Amount
+369,401,18,India,7,1047,Genuine,0,Low Risk,No Risk Factors
+370,45336,15,UK,6,544,Genuine,0,Low Risk,No Risk Factors
+371,66335,18,UK,7,1470,Genuine,0,Low Risk,No Risk Factors
+372,54340,3,UK,1,1098,Genuine,25,Low Risk,Unusual Time
+373,65826,17,Canada,1,1034,Genuine,0,Low Risk,No Risk Factors
+374,10592,1,UK,8,1508,Genuine,25,Low Risk,Unusual Time
+375,6202,0,India,13,1480,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+376,50436,14,Canada,13,1590,Genuine,25,Low Risk,Frequent Transactions
+377,85414,4,UK,2,1588,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+378,26741,19,India,12,660,Genuine,25,Low Risk,Frequent Transactions
+379,34684,10,Canada,10,160,Genuine,0,Low Risk,No Risk Factors
+380,32845,9,UK,11,1906,Genuine,25,Low Risk,Frequent Transactions
+381,23193,1,UK,9,1038,Genuine,25,Low Risk,Unusual Time
+382,66205,2,UK,7,1202,Genuine,25,Low Risk,Unusual Time
+383,51985,22,Canada,6,412,Genuine,0,Low Risk,No Risk Factors
+384,36731,22,India,1,1902,Genuine,0,Low Risk,No Risk Factors
+385,73091,11,India,1,1012,Genuine,0,Low Risk,No Risk Factors
+386,4114,19,USA,2,53,Genuine,0,Low Risk,No Risk Factors
+387,11193,4,UK,6,408,Genuine,25,Low Risk,Unusual Time
+388,18170,4,USA,14,847,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+389,35877,5,USA,6,1046,Genuine,0,Low Risk,No Risk Factors
+390,57058,8,India,2,1054,Genuine,0,Low Risk,No Risk Factors
+391,82174,1,Canada,1,703,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+392,10829,20,Canada,10,260,Genuine,0,Low Risk,No Risk Factors
+393,99813,11,India,5,1229,Genuine,25,Low Risk,High Amount
+394,45117,2,Canada,5,1083,Genuine,25,Low Risk,Unusual Time
+395,66420,19,USA,2,1495,Genuine,0,Low Risk,No Risk Factors
+396,27851,21,UK,6,776,Genuine,0,Low Risk,No Risk Factors
+397,78169,11,India,9,1490,Genuine,0,Low Risk,No Risk Factors
+398,54848,23,UK,2,1036,Genuine,0,Low Risk,No Risk Factors
+399,5901,16,Canada,10,1655,Genuine,0,Low Risk,No Risk Factors
+400,19290,9,UK,2,1951,Genuine,0,Low Risk,No Risk Factors
+401,49789,23,Canada,3,1998,Genuine,0,Low Risk,No Risk Factors
+402,51093,13,Canada,13,1314,Genuine,25,Low Risk,Frequent Transactions
+403,29692,22,USA,7,850,Genuine,0,Low Risk,No Risk Factors
+404,10747,16,Canada,6,1784,Genuine,0,Low Risk,No Risk Factors
+405,8816,17,USA,12,354,Genuine,25,Low Risk,Frequent Transactions
+406,88991,18,USA,8,1663,Genuine,25,Low Risk,High Amount
+407,87645,16,USA,8,1099,Genuine,25,Low Risk,High Amount
+408,90012,13,India,6,873,Genuine,25,Low Risk,High Amount
+409,70416,8,India,12,1740,Genuine,25,Low Risk,Frequent Transactions
+410,2468,7,Canada,11,1585,Genuine,25,Low Risk,Frequent Transactions
+411,77675,1,USA,10,1615,Genuine,25,Low Risk,Unusual Time
+412,6755,12,India,3,1465,Genuine,0,Low Risk,No Risk Factors
+413,70131,6,USA,3,991,Genuine,0,Low Risk,No Risk Factors
+414,76529,8,UK,1,1265,Genuine,0,Low Risk,No Risk Factors
+415,91183,21,UK,7,1018,Genuine,25,Low Risk,High Amount
+416,88022,21,UK,5,1885,Genuine,25,Low Risk,High Amount
+417,55866,10,Canada,4,1178,Genuine,0,Low Risk,No Risk Factors
+418,13503,13,USA,10,1810,Genuine,0,Low Risk,No Risk Factors
+419,32197,3,UK,4,1120,Genuine,25,Low Risk,Unusual Time
+420,78757,12,India,14,1750,Genuine,25,Low Risk,Frequent Transactions
+421,11066,1,UK,4,294,Genuine,25,Low Risk,Unusual Time
+422,99257,22,UK,6,209,Genuine,25,Low Risk,High Amount
+423,93948,4,UK,8,1367,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+424,53021,10,Canada,8,1112,Genuine,0,Low Risk,No Risk Factors
+425,49826,5,India,5,818,Genuine,0,Low Risk,No Risk Factors
+426,50400,17,USA,6,1800,Genuine,0,Low Risk,No Risk Factors
+427,22777,20,India,4,1961,Genuine,0,Low Risk,No Risk Factors
+428,55709,9,USA,12,390,Genuine,25,Low Risk,Frequent Transactions
+429,96925,3,Canada,14,325,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+430,56761,8,Canada,11,940,Genuine,25,Low Risk,Frequent Transactions
+431,31124,5,Canada,13,889,Genuine,25,Low Risk,Frequent Transactions
+432,70413,1,Canada,9,1856,Genuine,25,Low Risk,Unusual Time
+433,53106,16,USA,8,1181,Genuine,0,Low Risk,No Risk Factors
+434,95385,4,UK,10,668,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+435,15438,5,USA,12,1675,Genuine,25,Low Risk,Frequent Transactions
+436,68127,11,India,10,633,Genuine,0,Low Risk,No Risk Factors
+437,92872,22,Canada,1,577,Genuine,25,Low Risk,High Amount
+438,80235,20,Canada,2,1643,Genuine,25,Low Risk,High Amount
+439,19608,9,India,9,1683,Genuine,0,Low Risk,No Risk Factors
+440,3151,21,USA,8,137,Genuine,0,Low Risk,No Risk Factors
+441,48847,20,UK,14,1947,Genuine,25,Low Risk,Frequent Transactions
+442,87242,5,UK,3,1698,Genuine,25,Low Risk,High Amount
+443,87335,7,India,8,428,Genuine,25,Low Risk,High Amount
+444,54121,1,UK,12,1476,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+445,66512,11,USA,1,612,Genuine,0,Low Risk,No Risk Factors
+446,58435,12,USA,10,1874,Genuine,0,Low Risk,No Risk Factors
+447,56279,20,India,4,911,Genuine,0,Low Risk,No Risk Factors
+448,32193,6,USA,3,819,Genuine,0,Low Risk,No Risk Factors
+449,69778,9,Canada,6,141,Genuine,0,Low Risk,No Risk Factors
+450,80838,12,India,7,1107,Genuine,25,Low Risk,High Amount
+451,39834,16,USA,4,177,Genuine,0,Low Risk,No Risk Factors
+452,72715,20,India,7,198,Genuine,0,Low Risk,No Risk Factors
+453,73623,13,UK,9,624,Genuine,0,Low Risk,No Risk Factors
+454,94576,1,USA,11,1592,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+455,17119,21,Canada,2,1996,Genuine,0,Low Risk,No Risk Factors
+456,83713,10,USA,11,691,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+457,91894,0,India,3,1445,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+458,86772,18,India,5,401,Genuine,25,Low Risk,High Amount
+459,73947,20,USA,3,1722,Genuine,0,Low Risk,No Risk Factors
+460,82850,3,Canada,11,471,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+461,79734,18,Canada,8,218,Genuine,0,Low Risk,No Risk Factors
+462,28351,20,Canada,12,1949,Genuine,25,Low Risk,Frequent Transactions
+463,26045,10,India,10,929,Genuine,0,Low Risk,No Risk Factors
+464,90952,7,USA,8,1852,Genuine,25,Low Risk,High Amount
+465,32317,10,UK,8,1753,Genuine,0,Low Risk,No Risk Factors
+466,8408,3,India,12,632,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+467,6049,16,Canada,12,951,Genuine,25,Low Risk,Frequent Transactions
+468,52090,6,USA,9,906,Genuine,0,Low Risk,No Risk Factors
+469,1250,7,Canada,4,175,Genuine,0,Low Risk,No Risk Factors
+470,89580,2,UK,5,23,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+471,74840,21,Canada,5,1749,Genuine,0,Low Risk,No Risk Factors
+472,66717,1,Canada,8,1941,Genuine,25,Low Risk,Unusual Time
+473,94941,22,UK,7,235,Genuine,25,Low Risk,High Amount
+474,16996,14,USA,9,1037,Genuine,0,Low Risk,No Risk Factors
+475,46275,23,India,14,1125,Genuine,25,Low Risk,Frequent Transactions
+476,7905,21,USA,8,929,Genuine,0,Low Risk,No Risk Factors
+477,5337,21,UK,2,1560,Genuine,0,Low Risk,No Risk Factors
+478,20156,4,Canada,10,1900,Genuine,25,Low Risk,Unusual Time
+479,45643,23,USA,12,523,Genuine,25,Low Risk,Frequent Transactions
+480,56656,0,India,4,1809,Genuine,25,Low Risk,Unusual Time
+481,3443,3,UK,6,1476,Genuine,25,Low Risk,Unusual Time
+482,13600,14,USA,12,431,Genuine,25,Low Risk,Frequent Transactions
+483,53322,19,India,2,793,Genuine,0,Low Risk,No Risk Factors
+484,29475,18,UK,7,1630,Genuine,0,Low Risk,No Risk Factors
+485,9762,2,India,3,1737,Genuine,25,Low Risk,Unusual Time
+486,17064,19,UK,13,533,Genuine,25,Low Risk,Frequent Transactions
+487,59738,10,Canada,3,1876,Genuine,0,Low Risk,No Risk Factors
+488,73766,16,USA,11,979,Genuine,25,Low Risk,Frequent Transactions
+489,85167,12,India,2,1747,Genuine,25,Low Risk,High Amount
+490,67315,10,UK,11,1676,Genuine,25,Low Risk,Frequent Transactions
+491,69142,1,India,8,1317,Genuine,25,Low Risk,Unusual Time
+492,13384,8,India,6,810,Genuine,0,Low Risk,No Risk Factors
+493,72889,1,USA,1,913,Genuine,25,Low Risk,Unusual Time
+494,84764,20,Canada,12,1125,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+495,93568,8,India,1,1526,Genuine,25,Low Risk,High Amount
+496,61489,8,UK,7,1328,Genuine,0,Low Risk,No Risk Factors
+497,9535,7,UK,8,871,Genuine,0,Low Risk,No Risk Factors
+498,54440,16,Canada,5,540,Genuine,0,Low Risk,No Risk Factors
+499,44178,0,UK,12,1024,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+500,78932,10,Canada,11,1577,Genuine,25,Low Risk,Frequent Transactions
+501,51393,7,UK,5,1379,Genuine,0,Low Risk,No Risk Factors
+502,96081,9,USA,4,1327,Genuine,25,Low Risk,High Amount
+503,78881,6,India,14,1520,Genuine,25,Low Risk,Frequent Transactions
+504,60503,2,USA,6,1682,Genuine,25,Low Risk,Unusual Time
+505,29224,2,India,14,1792,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+506,95535,17,India,6,1998,Genuine,25,Low Risk,High Amount
+507,44019,4,India,3,227,Genuine,25,Low Risk,Unusual Time
+508,35347,11,USA,9,1260,Genuine,0,Low Risk,No Risk Factors
+509,94858,11,India,12,873,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+510,91847,18,USA,11,892,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+511,62852,5,Canada,14,1479,Genuine,25,Low Risk,Frequent Transactions
+512,56673,1,UK,7,1037,Genuine,25,Low Risk,Unusual Time
+513,59201,11,UK,1,210,Genuine,0,Low Risk,No Risk Factors
+514,26746,18,India,13,741,Genuine,25,Low Risk,Frequent Transactions
+515,23149,4,USA,7,397,Genuine,25,Low Risk,Unusual Time
+516,79705,11,UK,5,1124,Genuine,0,Low Risk,No Risk Factors
+517,98216,16,USA,5,31,Genuine,25,Low Risk,High Amount
+518,97479,16,USA,14,898,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+519,68485,9,India,13,1552,Genuine,25,Low Risk,Frequent Transactions
+520,40258,22,UK,2,649,Genuine,0,Low Risk,No Risk Factors
+521,65517,16,India,4,329,Genuine,0,Low Risk,No Risk Factors
+522,23389,14,India,12,1190,Genuine,25,Low Risk,Frequent Transactions
+523,9923,11,UK,6,1483,Genuine,0,Low Risk,No Risk Factors
+524,60260,15,UK,10,1846,Genuine,0,Low Risk,No Risk Factors
+525,42075,23,Canada,11,952,Genuine,25,Low Risk,Frequent Transactions
+526,9640,18,Canada,7,1124,Genuine,0,Low Risk,No Risk Factors
+527,16464,7,USA,11,621,Genuine,25,Low Risk,Frequent Transactions
+528,4711,20,UK,5,1879,Genuine,0,Low Risk,No Risk Factors
+529,27763,16,Canada,9,1197,Genuine,0,Low Risk,No Risk Factors
+530,52091,22,USA,3,1773,Genuine,0,Low Risk,No Risk Factors
+531,57779,4,USA,1,162,Genuine,25,Low Risk,Unusual Time
+532,31077,21,USA,4,1929,Genuine,0,Low Risk,No Risk Factors
+533,94804,15,Canada,9,1752,Genuine,25,Low Risk,High Amount
+534,49215,5,UK,4,776,Genuine,0,Low Risk,No Risk Factors
+535,91107,7,India,2,1287,Genuine,25,Low Risk,High Amount
+536,88323,17,USA,10,1828,Genuine,25,Low Risk,High Amount
+537,60990,11,Canada,14,274,Genuine,25,Low Risk,Frequent Transactions
+538,66487,14,Canada,14,1027,Genuine,25,Low Risk,Frequent Transactions
+539,18171,8,India,5,1052,Genuine,0,Low Risk,No Risk Factors
+540,59375,12,India,3,326,Genuine,0,Low Risk,No Risk Factors
+541,72469,14,Canada,13,940,Genuine,25,Low Risk,Frequent Transactions
+542,12038,9,UK,12,1173,Genuine,25,Low Risk,Frequent Transactions
+543,35295,15,India,13,540,Genuine,25,Low Risk,Frequent Transactions
+544,91780,6,Canada,9,488,Genuine,25,Low Risk,High Amount
+545,4100,16,India,4,822,Genuine,0,Low Risk,No Risk Factors
+546,70688,22,UK,6,1462,Genuine,0,Low Risk,No Risk Factors
+547,93710,20,USA,2,1089,Genuine,25,Low Risk,High Amount
+548,97956,21,India,6,356,Genuine,25,Low Risk,High Amount
+549,38404,6,UK,3,1557,Genuine,0,Low Risk,No Risk Factors
+550,69549,13,Canada,12,1276,Genuine,25,Low Risk,Frequent Transactions
+551,83086,14,India,12,235,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+552,89743,20,India,9,227,Genuine,25,Low Risk,High Amount
+553,20864,6,Canada,11,1549,Genuine,25,Low Risk,Frequent Transactions
+554,86127,8,USA,2,1337,Genuine,25,Low Risk,High Amount
+555,38594,18,Canada,12,49,Genuine,25,Low Risk,Frequent Transactions
+556,3473,15,India,12,118,Genuine,25,Low Risk,Frequent Transactions
+557,12261,7,Canada,9,54,Genuine,0,Low Risk,No Risk Factors
+558,97632,17,UK,5,1674,Genuine,25,Low Risk,High Amount
+559,92758,22,Canada,8,565,Genuine,25,Low Risk,High Amount
+560,27450,17,India,2,1068,Genuine,0,Low Risk,No Risk Factors
+561,93108,19,Canada,6,1839,Genuine,25,Low Risk,High Amount
+562,94397,6,USA,3,53,Genuine,25,Low Risk,High Amount
+563,25451,2,Canada,12,1610,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+564,88768,17,USA,12,558,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+565,15405,9,UK,14,1549,Genuine,25,Low Risk,Frequent Transactions
+566,75453,6,USA,10,1701,Genuine,0,Low Risk,No Risk Factors
+567,76897,16,Canada,5,1126,Genuine,0,Low Risk,No Risk Factors
+568,66053,13,India,12,1816,Genuine,25,Low Risk,Frequent Transactions
+569,57558,23,USA,8,1794,Genuine,0,Low Risk,No Risk Factors
+570,20458,2,UK,10,1873,Genuine,25,Low Risk,Unusual Time
+571,3367,11,USA,14,868,Genuine,25,Low Risk,Frequent Transactions
+572,82845,12,USA,1,398,Genuine,25,Low Risk,High Amount
+573,89688,1,USA,5,1162,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+574,38613,2,UK,3,675,Genuine,25,Low Risk,Unusual Time
+575,26192,4,Canada,4,1945,Genuine,25,Low Risk,Unusual Time
+576,11438,10,USA,2,387,Genuine,0,Low Risk,No Risk Factors
+577,512,7,USA,9,111,Genuine,0,Low Risk,No Risk Factors
+578,7643,22,India,3,614,Genuine,0,Low Risk,No Risk Factors
+579,33596,22,UK,2,17,Genuine,0,Low Risk,No Risk Factors
+580,60792,11,USA,10,1804,Genuine,0,Low Risk,No Risk Factors
+581,89184,6,UK,11,1206,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+582,93020,14,USA,9,884,Genuine,25,Low Risk,High Amount
+583,44525,23,Canada,7,1560,Genuine,0,Low Risk,No Risk Factors
+584,38856,16,Canada,6,541,Genuine,0,Low Risk,No Risk Factors
+585,18988,3,USA,1,171,Genuine,25,Low Risk,Unusual Time
+586,35835,21,Canada,5,409,Genuine,0,Low Risk,No Risk Factors
+587,47395,12,USA,12,740,Genuine,25,Low Risk,Frequent Transactions
+588,83142,17,Canada,11,1402,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+589,86099,0,India,14,1212,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+590,18055,15,India,11,858,Genuine,25,Low Risk,Frequent Transactions
+591,37941,12,India,3,230,Genuine,0,Low Risk,No Risk Factors
+592,70740,9,UK,1,1857,Genuine,0,Low Risk,No Risk Factors
+593,65610,11,UK,4,1876,Genuine,0,Low Risk,No Risk Factors
+594,35011,1,India,13,119,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+595,59131,22,UK,2,1180,Genuine,0,Low Risk,No Risk Factors
+596,88826,2,Canada,2,784,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+597,7457,9,USA,3,1711,Genuine,0,Low Risk,No Risk Factors
+598,32579,1,USA,8,465,Genuine,25,Low Risk,Unusual Time
+599,61576,22,USA,8,104,Genuine,0,Low Risk,No Risk Factors
+600,44911,12,India,12,1628,Genuine,25,Low Risk,Frequent Transactions
+601,36308,12,UK,7,698,Genuine,0,Low Risk,No Risk Factors
+602,20250,17,Canada,6,1996,Genuine,0,Low Risk,No Risk Factors
+603,71280,2,Canada,9,1819,Genuine,25,Low Risk,Unusual Time
+604,43386,6,India,4,1526,Genuine,0,Low Risk,No Risk Factors
+605,68550,13,Canada,12,1717,Genuine,25,Low Risk,Frequent Transactions
+606,21452,19,Canada,1,1706,Genuine,0,Low Risk,No Risk Factors
+607,55169,16,Canada,8,1723,Genuine,0,Low Risk,No Risk Factors
+608,14497,20,Canada,7,175,Genuine,0,Low Risk,No Risk Factors
+609,41655,11,UK,7,1758,Genuine,0,Low Risk,No Risk Factors
+610,47059,15,Canada,3,745,Genuine,0,Low Risk,No Risk Factors
+611,828,23,USA,4,1698,Genuine,0,Low Risk,No Risk Factors
+612,50617,11,India,10,1445,Genuine,0,Low Risk,No Risk Factors
+613,66334,14,UK,9,1158,Genuine,0,Low Risk,No Risk Factors
+614,40054,9,Canada,6,1415,Genuine,0,Low Risk,No Risk Factors
+615,47380,6,UK,5,1760,Genuine,0,Low Risk,No Risk Factors
+616,79559,19,Canada,3,1525,Genuine,0,Low Risk,No Risk Factors
+617,16879,4,USA,9,665,Genuine,25,Low Risk,Unusual Time
+618,64032,0,India,5,33,Genuine,25,Low Risk,Unusual Time
+619,73036,16,Canada,5,55,Genuine,0,Low Risk,No Risk Factors
+620,24566,2,Canada,14,1978,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+621,37039,12,Canada,4,519,Genuine,0,Low Risk,No Risk Factors
+622,69996,13,Canada,14,756,Genuine,25,Low Risk,Frequent Transactions
+623,35370,23,India,4,1849,Genuine,0,Low Risk,No Risk Factors
+624,59263,17,India,12,1662,Genuine,25,Low Risk,Frequent Transactions
+625,82737,3,USA,1,12,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+626,52034,17,India,7,1552,Genuine,0,Low Risk,No Risk Factors
+627,64995,4,Canada,9,720,Genuine,25,Low Risk,Unusual Time
+628,32407,15,USA,3,555,Genuine,0,Low Risk,No Risk Factors
+629,54198,0,USA,12,373,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+630,61021,20,USA,13,484,Genuine,25,Low Risk,Frequent Transactions
+631,5586,13,Canada,2,973,Genuine,0,Low Risk,No Risk Factors
+632,8435,14,UK,3,1671,Genuine,0,Low Risk,No Risk Factors
+633,87000,8,Canada,1,1252,Genuine,25,Low Risk,High Amount
+634,89212,14,India,6,623,Genuine,25,Low Risk,High Amount
+635,97303,16,India,11,307,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+636,11230,23,Canada,11,457,Genuine,25,Low Risk,Frequent Transactions
+637,87608,3,Canada,7,160,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+638,60666,11,USA,11,331,Genuine,25,Low Risk,Frequent Transactions
+639,66803,4,Canada,11,776,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+640,27292,4,USA,2,225,Genuine,25,Low Risk,Unusual Time
+641,1162,10,India,8,983,Genuine,0,Low Risk,No Risk Factors
+642,84176,5,USA,14,729,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+643,89880,6,Canada,6,1528,Genuine,25,Low Risk,High Amount
+644,21645,23,India,14,1480,Genuine,25,Low Risk,Frequent Transactions
+645,21789,13,UK,4,1069,Genuine,0,Low Risk,No Risk Factors
+646,11274,23,USA,5,1238,Genuine,0,Low Risk,No Risk Factors
+647,88561,10,India,8,1083,Genuine,25,Low Risk,High Amount
+648,9448,12,USA,14,644,Genuine,25,Low Risk,Frequent Transactions
+649,23814,1,India,3,616,Genuine,25,Low Risk,Unusual Time
+650,38202,6,India,3,195,Genuine,0,Low Risk,No Risk Factors
+651,74560,19,USA,14,1949,Genuine,25,Low Risk,Frequent Transactions
+652,90030,3,UK,14,489,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+653,6901,7,India,11,157,Genuine,25,Low Risk,Frequent Transactions
+654,72367,19,India,4,610,Genuine,0,Low Risk,No Risk Factors
+655,48236,21,India,1,1250,Genuine,0,Low Risk,No Risk Factors
+656,23725,20,UK,9,412,Genuine,0,Low Risk,No Risk Factors
+657,82973,18,UK,8,1229,Genuine,25,Low Risk,High Amount
+658,72692,12,Canada,8,1103,Genuine,0,Low Risk,No Risk Factors
+659,77152,13,USA,14,1148,Genuine,25,Low Risk,Frequent Transactions
+660,44361,9,UK,10,471,Genuine,0,Low Risk,No Risk Factors
+661,1642,10,USA,6,1964,Genuine,0,Low Risk,No Risk Factors
+662,21777,1,Canada,7,1242,Genuine,25,Low Risk,Unusual Time
+663,46832,8,USA,6,516,Genuine,0,Low Risk,No Risk Factors
+664,50443,16,UK,9,1626,Genuine,0,Low Risk,No Risk Factors
+665,39181,2,USA,3,1128,Genuine,25,Low Risk,Unusual Time
+666,62956,23,UK,14,393,Genuine,25,Low Risk,Frequent Transactions
+667,93205,5,USA,3,631,Genuine,25,Low Risk,High Amount
+668,88958,4,UK,3,1669,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+669,19165,4,UK,10,1848,Genuine,25,Low Risk,Unusual Time
+670,83560,21,USA,3,608,Genuine,25,Low Risk,High Amount
+671,88192,14,Canada,9,980,Genuine,25,Low Risk,High Amount
+672,54793,22,India,12,434,Genuine,25,Low Risk,Frequent Transactions
+673,27062,16,Canada,4,1355,Genuine,0,Low Risk,No Risk Factors
+674,28395,8,USA,13,1167,Genuine,25,Low Risk,Frequent Transactions
+675,13907,2,Canada,7,1824,Genuine,25,Low Risk,Unusual Time
+676,42448,19,UK,14,540,Genuine,25,Low Risk,Frequent Transactions
+677,26532,16,India,9,278,Genuine,0,Low Risk,No Risk Factors
+678,83385,9,USA,11,233,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+679,91892,2,USA,12,1553,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+680,57954,17,USA,7,1595,Genuine,0,Low Risk,No Risk Factors
+681,40362,17,India,9,1114,Genuine,0,Low Risk,No Risk Factors
+682,37180,16,UK,12,1516,Genuine,25,Low Risk,Frequent Transactions
+683,1424,23,USA,3,1223,Genuine,0,Low Risk,No Risk Factors
+684,91367,2,Canada,4,362,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+685,36009,2,USA,14,1465,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+686,89439,5,USA,8,26,Genuine,25,Low Risk,High Amount
+687,19970,12,USA,6,1049,Genuine,0,Low Risk,No Risk Factors
+688,34678,23,USA,5,1418,Genuine,0,Low Risk,No Risk Factors
+689,72224,14,UK,13,507,Genuine,25,Low Risk,Frequent Transactions
+690,26890,8,Canada,4,1325,Genuine,0,Low Risk,No Risk Factors
+691,25389,3,UK,8,1363,Genuine,25,Low Risk,Unusual Time
+692,55229,13,Canada,1,267,Genuine,0,Low Risk,No Risk Factors
+693,93814,4,USA,14,461,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+694,94346,1,India,9,1717,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+695,15585,10,UK,1,456,Genuine,0,Low Risk,No Risk Factors
+696,44582,8,India,8,1384,Genuine,0,Low Risk,No Risk Factors
+697,86288,23,UK,4,1092,Genuine,25,Low Risk,High Amount
+698,4848,2,USA,9,1007,Genuine,25,Low Risk,Unusual Time
+699,86869,8,UK,14,863,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+700,9535,2,USA,11,1436,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+701,3809,1,UK,5,1995,Genuine,25,Low Risk,Unusual Time
+702,30455,11,USA,3,491,Genuine,0,Low Risk,No Risk Factors
+703,55871,9,USA,9,1857,Genuine,0,Low Risk,No Risk Factors
+704,57899,8,Canada,11,1073,Genuine,25,Low Risk,Frequent Transactions
+705,13216,14,USA,14,1711,Genuine,25,Low Risk,Frequent Transactions
+706,25570,7,Canada,14,564,Genuine,25,Low Risk,Frequent Transactions
+707,42444,4,USA,9,1126,Genuine,25,Low Risk,Unusual Time
+708,43018,10,India,4,216,Genuine,0,Low Risk,No Risk Factors
+709,52324,1,USA,11,1462,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+710,39398,23,India,4,1724,Genuine,0,Low Risk,No Risk Factors
+711,80319,14,India,12,1593,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+712,61729,5,USA,8,559,Genuine,0,Low Risk,No Risk Factors
+713,66140,7,India,2,159,Genuine,0,Low Risk,No Risk Factors
+714,99618,4,Canada,9,489,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+715,99935,15,UK,13,686,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+716,28116,17,USA,14,1266,Genuine,25,Low Risk,Frequent Transactions
+717,24060,5,India,6,794,Genuine,0,Low Risk,No Risk Factors
+718,33691,4,USA,9,1777,Genuine,25,Low Risk,Unusual Time
+719,82948,15,Canada,8,1906,Genuine,25,Low Risk,High Amount
+720,67741,12,USA,7,5,Genuine,25,Low Risk,New Account
+721,36495,4,USA,13,1620,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+722,22800,12,India,14,1844,Genuine,25,Low Risk,Frequent Transactions
+723,34720,16,Canada,1,361,Genuine,0,Low Risk,No Risk Factors
+724,20659,17,UK,14,459,Genuine,25,Low Risk,Frequent Transactions
+725,93145,7,UK,12,248,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+726,93496,12,India,3,1590,Genuine,25,Low Risk,High Amount
+727,61742,18,USA,11,1697,Genuine,25,Low Risk,Frequent Transactions
+728,76639,2,India,14,946,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+729,21832,23,India,2,422,Genuine,0,Low Risk,No Risk Factors
+730,91462,7,India,5,1947,Genuine,25,Low Risk,High Amount
+731,30454,1,USA,5,1762,Genuine,25,Low Risk,Unusual Time
+732,13943,7,Canada,5,15,Genuine,0,Low Risk,No Risk Factors
+733,71826,12,India,4,736,Genuine,0,Low Risk,No Risk Factors
+734,17740,12,USA,5,1597,Genuine,0,Low Risk,No Risk Factors
+735,52628,0,Canada,3,1146,Genuine,25,Low Risk,Unusual Time
+736,38513,5,India,12,277,Genuine,25,Low Risk,Frequent Transactions
+737,52738,23,UK,1,1582,Genuine,0,Low Risk,No Risk Factors
+738,52836,18,Canada,5,453,Genuine,0,Low Risk,No Risk Factors
+739,68966,15,India,13,1414,Genuine,25,Low Risk,Frequent Transactions
+740,19187,7,Canada,9,1318,Genuine,0,Low Risk,No Risk Factors
+741,41530,0,Canada,13,1598,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+742,24604,15,Canada,9,598,Genuine,0,Low Risk,No Risk Factors
+743,7214,8,Canada,4,446,Genuine,0,Low Risk,No Risk Factors
+744,78959,12,Canada,3,210,Genuine,0,Low Risk,No Risk Factors
+745,99757,10,Canada,1,1614,Genuine,25,Low Risk,High Amount
+746,11075,12,India,2,714,Genuine,0,Low Risk,No Risk Factors
+747,11123,20,UK,8,302,Genuine,0,Low Risk,No Risk Factors
+748,21547,9,USA,1,1933,Genuine,0,Low Risk,No Risk Factors
+749,90569,3,Canada,8,1247,Suspicious,50,Medium Risk,"High Amount, Unusual Time"
+750,24059,5,USA,13,1758,Genuine,25,Low Risk,Frequent Transactions
+751,66303,6,India,7,3,Genuine,25,Low Risk,New Account
+752,29803,4,Canada,8,990,Genuine,25,Low Risk,Unusual Time
+753,9437,10,UK,12,1542,Genuine,25,Low Risk,Frequent Transactions
+754,46527,12,USA,6,1117,Genuine,0,Low Risk,No Risk Factors
+755,61629,18,Canada,12,520,Genuine,25,Low Risk,Frequent Transactions
+756,84765,22,India,14,1452,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+757,32021,9,UK,9,493,Genuine,0,Low Risk,No Risk Factors
+758,33407,9,USA,3,1259,Genuine,0,Low Risk,No Risk Factors
+759,27455,10,USA,10,620,Genuine,0,Low Risk,No Risk Factors
+760,4935,20,Canada,4,1185,Genuine,0,Low Risk,No Risk Factors
+761,20259,6,UK,13,1745,Genuine,25,Low Risk,Frequent Transactions
+762,47705,17,UK,6,1776,Genuine,0,Low Risk,No Risk Factors
+763,38188,3,UK,8,331,Genuine,25,Low Risk,Unusual Time
+764,78852,1,UK,5,333,Genuine,25,Low Risk,Unusual Time
+765,55384,13,India,3,50,Genuine,0,Low Risk,No Risk Factors
+766,57143,12,UK,6,1547,Genuine,0,Low Risk,No Risk Factors
+767,35647,11,USA,4,863,Genuine,0,Low Risk,No Risk Factors
+768,97107,6,USA,9,1692,Genuine,25,Low Risk,High Amount
+769,82944,1,India,13,1516,Suspicious,75,High Risk,"High Amount, Unusual Time, Frequent Transactions"
+770,27632,12,USA,3,1606,Genuine,0,Low Risk,No Risk Factors
+771,34449,13,USA,4,1705,Genuine,0,Low Risk,No Risk Factors
+772,45545,16,UK,7,272,Genuine,0,Low Risk,No Risk Factors
+773,5813,8,USA,7,580,Genuine,0,Low Risk,No Risk Factors
+774,56278,16,India,12,1891,Genuine,25,Low Risk,Frequent Transactions
+775,49507,7,UK,12,1276,Genuine,25,Low Risk,Frequent Transactions
+776,70440,1,Canada,4,560,Genuine,25,Low Risk,Unusual Time
+777,51090,23,UK,6,696,Genuine,0,Low Risk,No Risk Factors
+778,75772,12,India,12,1856,Genuine,25,Low Risk,Frequent Transactions
+779,65645,2,UK,13,1723,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+780,84891,15,UK,3,1114,Genuine,25,Low Risk,High Amount
+781,58241,5,India,6,446,Genuine,0,Low Risk,No Risk Factors
+782,23893,18,UK,12,1017,Genuine,25,Low Risk,Frequent Transactions
+783,56670,6,India,2,1356,Genuine,0,Low Risk,No Risk Factors
+784,95184,9,India,8,1163,Genuine,25,Low Risk,High Amount
+785,37992,8,Canada,2,357,Genuine,0,Low Risk,No Risk Factors
+786,1115,1,USA,11,1625,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+787,61913,14,USA,7,274,Genuine,0,Low Risk,No Risk Factors
+788,27812,4,UK,9,1043,Genuine,25,Low Risk,Unusual Time
+789,8515,21,UK,1,311,Genuine,0,Low Risk,No Risk Factors
+790,62392,3,Canada,8,870,Genuine,25,Low Risk,Unusual Time
+791,23933,19,Canada,7,886,Genuine,0,Low Risk,No Risk Factors
+792,4258,3,Canada,6,154,Genuine,25,Low Risk,Unusual Time
+793,62780,17,India,6,1414,Genuine,0,Low Risk,No Risk Factors
+794,20409,3,Canada,6,1284,Genuine,25,Low Risk,Unusual Time
+795,7070,16,Canada,9,620,Genuine,0,Low Risk,No Risk Factors
+796,72574,11,UK,2,883,Genuine,0,Low Risk,No Risk Factors
+797,86804,21,Canada,1,797,Genuine,25,Low Risk,High Amount
+798,46640,16,India,13,1595,Genuine,25,Low Risk,Frequent Transactions
+799,20484,9,India,12,125,Genuine,25,Low Risk,Frequent Transactions
+800,18117,21,UK,6,1378,Genuine,0,Low Risk,No Risk Factors
+801,75980,0,Canada,10,1297,Genuine,25,Low Risk,Unusual Time
+802,8802,21,Canada,11,619,Genuine,25,Low Risk,Frequent Transactions
+803,484,23,India,8,1835,Genuine,0,Low Risk,No Risk Factors
+804,504,17,Canada,3,245,Genuine,0,Low Risk,No Risk Factors
+805,41043,17,Canada,12,848,Genuine,25,Low Risk,Frequent Transactions
+806,48026,13,Canada,10,450,Genuine,0,Low Risk,No Risk Factors
+807,29289,14,USA,1,930,Genuine,0,Low Risk,No Risk Factors
+808,12863,11,UK,9,1271,Genuine,0,Low Risk,No Risk Factors
+809,18484,3,USA,13,520,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+810,60200,2,UK,13,1165,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+811,98242,19,India,1,362,Genuine,25,Low Risk,High Amount
+812,9960,11,Canada,3,8,Genuine,0,Low Risk,No Risk Factors
+813,80742,6,UK,8,478,Genuine,25,Low Risk,High Amount
+814,50712,10,USA,14,1376,Genuine,25,Low Risk,Frequent Transactions
+815,23674,0,Canada,3,495,Genuine,25,Low Risk,Unusual Time
+816,23624,5,India,13,1630,Genuine,25,Low Risk,Frequent Transactions
+817,69272,14,UK,4,833,Genuine,0,Low Risk,No Risk Factors
+818,11016,14,UK,8,1451,Genuine,0,Low Risk,No Risk Factors
+819,4909,18,UK,1,1063,Genuine,0,Low Risk,No Risk Factors
+820,32301,10,Canada,13,593,Genuine,25,Low Risk,Frequent Transactions
+821,53430,22,USA,13,187,Genuine,25,Low Risk,Frequent Transactions
+822,13556,1,USA,6,1620,Genuine,25,Low Risk,Unusual Time
+823,56497,13,UK,1,1624,Genuine,0,Low Risk,No Risk Factors
+824,38865,1,India,14,754,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+825,34916,3,India,1,1878,Genuine,25,Low Risk,Unusual Time
+826,45206,16,USA,14,93,Genuine,25,Low Risk,Frequent Transactions
+827,54032,2,India,8,86,Genuine,25,Low Risk,Unusual Time
+828,17200,12,USA,11,1068,Genuine,25,Low Risk,Frequent Transactions
+829,57191,8,UK,4,137,Genuine,0,Low Risk,No Risk Factors
+830,22049,6,USA,12,421,Genuine,25,Low Risk,Frequent Transactions
+831,70180,14,USA,1,74,Genuine,0,Low Risk,No Risk Factors
+832,37844,22,UK,10,1572,Genuine,0,Low Risk,No Risk Factors
+833,45643,10,India,7,1637,Genuine,0,Low Risk,No Risk Factors
+834,92293,19,USA,5,1536,Genuine,25,Low Risk,High Amount
+835,36287,1,USA,5,1180,Genuine,25,Low Risk,Unusual Time
+836,7339,14,UK,1,1962,Genuine,0,Low Risk,No Risk Factors
+837,14589,13,India,14,1279,Genuine,25,Low Risk,Frequent Transactions
+838,58117,19,USA,10,171,Genuine,0,Low Risk,No Risk Factors
+839,61977,21,UK,11,1752,Genuine,25,Low Risk,Frequent Transactions
+840,43225,10,USA,6,170,Genuine,0,Low Risk,No Risk Factors
+841,50022,2,Canada,14,1788,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+842,94174,16,UK,9,872,Genuine,25,Low Risk,High Amount
+843,32149,11,India,9,322,Genuine,0,Low Risk,No Risk Factors
+844,37231,23,India,8,1591,Genuine,0,Low Risk,No Risk Factors
+845,43044,20,India,5,456,Genuine,0,Low Risk,No Risk Factors
+846,74063,14,India,1,944,Genuine,0,Low Risk,No Risk Factors
+847,24385,15,USA,9,1627,Genuine,0,Low Risk,No Risk Factors
+848,37726,4,USA,1,790,Genuine,25,Low Risk,Unusual Time
+849,42908,19,India,8,613,Genuine,0,Low Risk,No Risk Factors
+850,88564,5,India,5,1179,Genuine,25,Low Risk,High Amount
+851,53971,18,India,3,889,Genuine,0,Low Risk,No Risk Factors
+852,19298,4,USA,11,349,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+853,19858,2,India,7,1475,Genuine,25,Low Risk,Unusual Time
+854,15354,0,India,7,1900,Genuine,25,Low Risk,Unusual Time
+855,44338,5,Canada,9,1677,Genuine,0,Low Risk,No Risk Factors
+856,1352,14,Canada,7,1197,Genuine,0,Low Risk,No Risk Factors
+857,39864,1,India,13,10,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+858,77809,2,UK,11,740,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+859,37541,16,India,14,1289,Genuine,25,Low Risk,Frequent Transactions
+860,92334,23,Canada,3,1462,Genuine,25,Low Risk,High Amount
+861,53782,11,UK,11,1784,Genuine,25,Low Risk,Frequent Transactions
+862,59594,17,UK,13,1271,Genuine,25,Low Risk,Frequent Transactions
+863,81417,14,India,14,667,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+864,65315,11,Canada,13,546,Genuine,25,Low Risk,Frequent Transactions
+865,78687,15,Canada,1,1523,Genuine,0,Low Risk,No Risk Factors
+866,7049,7,UK,8,129,Genuine,0,Low Risk,No Risk Factors
+867,55493,13,India,12,1696,Genuine,25,Low Risk,Frequent Transactions
+868,73653,16,USA,3,601,Genuine,0,Low Risk,No Risk Factors
+869,7041,20,USA,12,605,Genuine,25,Low Risk,Frequent Transactions
+870,26034,7,Canada,8,327,Genuine,0,Low Risk,No Risk Factors
+871,23486,14,USA,8,1777,Genuine,0,Low Risk,No Risk Factors
+872,61986,13,Canada,13,1859,Genuine,25,Low Risk,Frequent Transactions
+873,75845,17,Canada,5,980,Genuine,0,Low Risk,No Risk Factors
+874,83351,19,Canada,13,404,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+875,94556,6,USA,12,629,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+876,53513,2,Canada,13,1630,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+877,56900,11,UK,1,1699,Genuine,0,Low Risk,No Risk Factors
+878,97339,20,India,13,1635,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+879,42418,23,India,10,1649,Genuine,0,Low Risk,No Risk Factors
+880,70273,2,Canada,7,1383,Genuine,25,Low Risk,Unusual Time
+881,70490,19,India,12,1627,Genuine,25,Low Risk,Frequent Transactions
+882,52429,13,USA,10,1882,Genuine,0,Low Risk,No Risk Factors
+883,43188,14,USA,5,718,Genuine,0,Low Risk,No Risk Factors
+884,39911,13,India,8,1041,Genuine,0,Low Risk,No Risk Factors
+885,55579,6,USA,9,274,Genuine,0,Low Risk,No Risk Factors
+886,85492,16,India,11,685,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+887,87469,11,India,14,116,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+888,20063,19,India,7,861,Genuine,0,Low Risk,No Risk Factors
+889,55223,3,Canada,14,693,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+890,92805,8,India,13,1115,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+891,73577,5,Canada,7,1106,Genuine,0,Low Risk,No Risk Factors
+892,14488,15,India,1,324,Genuine,0,Low Risk,No Risk Factors
+893,5669,21,India,4,961,Genuine,0,Low Risk,No Risk Factors
+894,69936,21,India,2,114,Genuine,0,Low Risk,No Risk Factors
+895,36686,20,USA,2,1793,Genuine,0,Low Risk,No Risk Factors
+896,12115,20,Canada,2,1082,Genuine,0,Low Risk,No Risk Factors
+897,45102,1,Canada,4,154,Genuine,25,Low Risk,Unusual Time
+898,6354,23,India,14,1901,Genuine,25,Low Risk,Frequent Transactions
+899,17244,7,India,1,1428,Genuine,0,Low Risk,No Risk Factors
+900,24314,10,USA,4,1652,Genuine,0,Low Risk,No Risk Factors
+901,80819,12,USA,2,1879,Genuine,25,Low Risk,High Amount
+902,71874,16,USA,5,1290,Genuine,0,Low Risk,No Risk Factors
+903,6190,7,Canada,3,315,Genuine,0,Low Risk,No Risk Factors
+904,11737,20,Canada,12,1739,Genuine,25,Low Risk,Frequent Transactions
+905,22515,17,Canada,8,1065,Genuine,0,Low Risk,No Risk Factors
+906,24171,17,India,4,105,Genuine,0,Low Risk,No Risk Factors
+907,58343,13,Canada,1,1925,Genuine,0,Low Risk,No Risk Factors
+908,41340,14,UK,1,1914,Genuine,0,Low Risk,No Risk Factors
+909,83907,5,UK,12,1217,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+910,33534,10,USA,10,1425,Genuine,0,Low Risk,No Risk Factors
+911,69824,12,Canada,3,1302,Genuine,0,Low Risk,No Risk Factors
+912,75797,0,UK,9,354,Genuine,25,Low Risk,Unusual Time
+913,28832,5,USA,7,1016,Genuine,0,Low Risk,No Risk Factors
+914,11414,8,Canada,2,1773,Genuine,0,Low Risk,No Risk Factors
+915,24054,7,India,13,1961,Genuine,25,Low Risk,Frequent Transactions
+916,57208,10,UK,9,733,Genuine,0,Low Risk,No Risk Factors
+917,87144,21,India,10,1604,Genuine,25,Low Risk,High Amount
+918,87605,18,Canada,2,709,Genuine,25,Low Risk,High Amount
+919,36768,23,UK,3,1280,Genuine,0,Low Risk,No Risk Factors
+920,23161,8,Canada,11,651,Genuine,25,Low Risk,Frequent Transactions
+921,79352,16,India,13,824,Genuine,25,Low Risk,Frequent Transactions
+922,39849,11,UK,10,947,Genuine,0,Low Risk,No Risk Factors
+923,17007,13,India,14,661,Genuine,25,Low Risk,Frequent Transactions
+924,18877,14,Canada,2,99,Genuine,0,Low Risk,No Risk Factors
+925,93329,15,Canada,3,588,Genuine,25,Low Risk,High Amount
+926,51845,21,India,6,282,Genuine,0,Low Risk,No Risk Factors
+927,91965,21,UK,9,1907,Genuine,25,Low Risk,High Amount
+928,81918,19,India,9,403,Genuine,25,Low Risk,High Amount
+929,23724,0,Canada,7,1133,Genuine,25,Low Risk,Unusual Time
+930,23421,9,India,12,700,Genuine,25,Low Risk,Frequent Transactions
+931,10588,7,Canada,3,199,Genuine,0,Low Risk,No Risk Factors
+932,22674,17,India,4,1327,Genuine,0,Low Risk,No Risk Factors
+933,5340,0,UK,6,327,Genuine,25,Low Risk,Unusual Time
+934,43321,1,UK,11,154,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+935,10578,0,India,5,552,Genuine,25,Low Risk,Unusual Time
+936,55745,0,India,2,1669,Genuine,25,Low Risk,Unusual Time
+937,19362,8,UK,13,405,Genuine,25,Low Risk,Frequent Transactions
+938,52896,12,Canada,6,462,Genuine,0,Low Risk,No Risk Factors
+939,4532,0,UK,3,132,Genuine,25,Low Risk,Unusual Time
+940,95357,12,Canada,14,791,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+941,64391,19,India,8,874,Genuine,0,Low Risk,No Risk Factors
+942,79204,21,India,2,84,Genuine,0,Low Risk,No Risk Factors
+943,59499,6,Canada,1,1423,Genuine,0,Low Risk,No Risk Factors
+944,79814,1,India,9,754,Genuine,25,Low Risk,Unusual Time
+945,50528,5,Canada,14,628,Genuine,25,Low Risk,Frequent Transactions
+946,87831,6,USA,12,1133,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+947,402,13,UK,3,221,Genuine,0,Low Risk,No Risk Factors
+948,82658,17,USA,11,1928,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+949,155,14,Canada,1,553,Genuine,0,Low Risk,No Risk Factors
+950,8817,1,UK,7,1392,Genuine,25,Low Risk,Unusual Time
+951,28799,9,Canada,13,1171,Genuine,25,Low Risk,Frequent Transactions
+952,73786,22,UK,10,112,Genuine,0,Low Risk,No Risk Factors
+953,67761,11,UK,5,615,Genuine,0,Low Risk,No Risk Factors
+954,44347,16,UK,5,1582,Genuine,0,Low Risk,No Risk Factors
+955,16848,7,UK,14,924,Genuine,25,Low Risk,Frequent Transactions
+956,4721,10,Canada,1,1518,Genuine,0,Low Risk,No Risk Factors
+957,15134,2,UK,9,1529,Genuine,25,Low Risk,Unusual Time
+958,5226,5,UK,7,475,Genuine,0,Low Risk,No Risk Factors
+959,5222,8,USA,8,836,Genuine,0,Low Risk,No Risk Factors
+960,18130,5,India,9,1914,Genuine,0,Low Risk,No Risk Factors
+961,82938,8,India,6,271,Genuine,25,Low Risk,High Amount
+962,84817,6,USA,12,421,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+963,55758,8,USA,5,1921,Genuine,0,Low Risk,No Risk Factors
+964,38738,17,Canada,6,707,Genuine,0,Low Risk,No Risk Factors
+965,67167,11,Canada,11,1391,Genuine,25,Low Risk,Frequent Transactions
+966,88969,7,Canada,2,1304,Genuine,25,Low Risk,High Amount
+967,34774,7,USA,4,1307,Genuine,0,Low Risk,No Risk Factors
+968,35954,17,USA,3,40,Genuine,0,Low Risk,No Risk Factors
+969,46371,19,UK,13,1983,Genuine,25,Low Risk,Frequent Transactions
+970,73788,14,Canada,7,189,Genuine,0,Low Risk,No Risk Factors
+971,38618,6,Canada,9,1188,Genuine,0,Low Risk,No Risk Factors
+972,10367,10,Canada,5,994,Genuine,0,Low Risk,No Risk Factors
+973,90925,19,India,6,1560,Genuine,25,Low Risk,High Amount
+974,1162,15,UK,10,536,Genuine,0,Low Risk,No Risk Factors
+975,50548,3,Canada,14,1028,Suspicious,50,Medium Risk,"Unusual Time, Frequent Transactions"
+976,95562,5,Canada,12,1859,Suspicious,50,Medium Risk,"High Amount, Frequent Transactions"
+977,6329,21,Canada,12,290,Genuine,25,Low Risk,Frequent Transactions
+978,56893,2,India,2,1977,Genuine,25,Low Risk,Unusual Time
+979,48015,8,India,3,433,Genuine,0,Low Risk,No Risk Factors
+980,4732,9,USA,3,471,Genuine,0,Low Risk,No Risk Factors
+981,3696,13,UK,12,1205,Genuine,25,Low Risk,Frequent Transactions
+982,6268,10,USA,12,1272,Genuine,25,Low Risk,Frequent Transactions
+983,7661,17,UK,9,628,Genuine,0,Low Risk,No Risk Factors
+984,73894,21,India,7,279,Genuine,0,Low Risk,No Risk Factors
+985,82252,11,Canada,8,877,Genuine,25,Low Risk,High Amount
+986,26834,22,USA,11,581,Genuine,25,Low Risk,Frequent Transactions
+987,6471,11,Canada,10,863,Genuine,0,Low Risk,No Risk Factors
+988,26169,12,USA,11,254,Genuine,25,Low Risk,Frequent Transactions
+989,80005,12,India,9,181,Genuine,25,Low Risk,High Amount
+990,13010,18,India,6,1854,Genuine,0,Low Risk,No Risk Factors
+991,73579,18,India,4,681,Genuine,0,Low Risk,No Risk Factors
+992,77835,22,USA,12,825,Genuine,25,Low Risk,Frequent Transactions
+993,81364,13,UK,1,1533,Genuine,25,Low Risk,High Amount
+994,23375,3,USA,8,1785,Genuine,25,Low Risk,Unusual Time
+995,72374,12,UK,7,700,Genuine,0,Low Risk,No Risk Factors
+996,81549,7,USA,2,566,Genuine,25,Low Risk,High Amount
+997,60104,22,USA,8,1350,Genuine,0,Low Risk,No Risk Factors
+998,63081,20,India,12,1381,Genuine,25,Low Risk,Frequent Transactions
+999,84759,22,Canada,5,1849,Genuine,25,Low Risk,High Amount
+1000,54653,18,Canada,7,1674,Genuine,0,Low Risk,No Risk Factors
